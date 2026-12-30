@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Triangle Splatting Codec"
+type: software
+license: MIT
+repository-code: "https://github.com/rezvanjoshaghani/triangle-splatting-codec"
+authors:
+  - family-names: Joshaghani
+    given-names: Rezvan
+  - family-names: Cutchin
+    given-names: Steven
+preferred-citation:
+  type: article
+  title: "Post-Training Compression of Triangle Splatting with Appearance Coded on Decoded Geometry"
+  year: 2026
+  authors:
+    - family-names: Joshaghani
+      given-names: Rezvan
+      affiliation: "Boise State University"
+    - family-names: Cutchin
+      given-names: Steven
+      affiliation: "Boise State University"

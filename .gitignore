@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# models and compressed files
+*.pt
+*.ply
+*.npy
+*.tsc
+*.jxls
+*.gode
+*.dict
+output/
+decoded/
+gode_output/
+data/

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tscodec"
+version = "1.0.0"
+description = "Post-training codec for Triangle Splatting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rezvan Joshaghani" }, { name = "Steven Cutchin" }]
+dependencies = ["numba>=0.59", "numpy>=1.26", "torch>=2.0", "zstandard>=0.22"]
+
+[project.urls]
+Repository = "https://github.com/rezvanjoshaghani/triangle-splatting-codec"
+
+[project.optional-dependencies]
+baselines = ["imagecodecs>=2025.3.30", "plas @ git+https://github.com/fraunhoferhhi/PLAS.git"]
+test = ["pytest"]
+
+[project.scripts]
+tscodec = "tscodec.__main__:main"
+
+[tool.setuptools]
+packages = ["tscodec"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
