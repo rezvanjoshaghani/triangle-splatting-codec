@@ -91,7 +91,9 @@ The sort of the first baseline should run on a GPU. The last command needs the e
 
 ## File format
 
-A file has an identification of 8 bytes, a version, a JSON header, and three segments for the geometry, the appearance, and the opacity. Each segment has a checksum. The arithmetic and the Huffman streams, the geometry segment, and the opacity segment are the same as in the evaluation of the paper, and the decoded values are identical. The header is shorter than in the evaluation, so a file is about 7 KB smaller than the paper reports.
+A file has an identification of 8 bytes, a version, a JSON header, and three segments for the geometry, the appearance, and the opacity. Each segment has a checksum. The arithmetic and the Huffman streams, the geometry segment, and the opacity segment are the same as in the evaluation of the paper, and the decoded values are identical. The header and the description of the appearance segment are shorter than in the evaluation, so a file is 6.5–7.0 KiB smaller than the paper reports at the default step.
+
+For each group of coefficients, the encoder keeps the lossless form with the smallest estimated size, which is the size of its arrays before DEFLATE plus 300 bytes per array.
 
 | module | content |
 | --- | --- |
